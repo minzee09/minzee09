@@ -75,20 +75,20 @@ AI 보고서의 판정과 금액, 인용 근거를 <a href="https://github.com/b
 
 <table>
   <tr>
-    <td valign="top" align="center" width="180"><strong><code>2026.07–2026.12</code></strong></td>
+    <td valign="top" align="center" width="180"><strong><code>2026.07–2026.12</code></strong><br>부트캠프</td>
     <td width="690"><strong>SKALA (SK AI Leader Academy)</strong><br>
     SK AX 주관 AI 서비스 개발자 양성 과정 4기 수료</td>
   </tr>
   <tr>
-    <td valign="top" align="center" width="180"><strong><code>2020.03–2025.08</code></strong></td>
-    <td width="690"><strong>서울여자대학교 &nbsp; 공학사</strong><br>
+    <td valign="top" align="center" width="180"><strong><code>2020.03–2025.08</code></strong><br>공학사</td>
+    <td width="690"><strong>서울여자대학교</strong><br>
     디지털미디어학과<br>
     소프트웨어융합학과 (복수전공)</td>
   </tr>
   <tr>
-    <td valign="top" align="center" width="180"><strong><code>2023.08–2023.12</code></strong></td>
+    <td valign="top" align="center" width="180"><strong><code>2023.08–2023.12</code></strong><br>교환학생</td>
     <td width="690"><strong>North Dakota State University</strong><br>
-    미국 노스다코타주 파고에서 Computer Science 교환학생으로 수학 (GPA 4.0/4.0)<br>
+    미국 노스다코타주 파고에서 컴퓨터과학 전공 과목 이수 (GPA 4.0/4.0)<br>
     현지 <strong>Caribou Coffee</strong>에서 영어로 고객을 응대하며 매니저의 근무 평가에서 만점을 받았습니다.</td>
   </tr>
 </table>

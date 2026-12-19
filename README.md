@@ -68,28 +68,28 @@ Co-authored a <a href="https://doi.org/10.46248/kidrs.2025.1.291">study on art c
 | --- | --- | --- |
 | <strong><code>2025</code></strong> | **7th UMC Demo Day** ([HOMEMASTER](https://github.com/UMC-Master/frontend))<br>University MakeUs Challenge (UMC), NE(O)RDINARY | **Excellence Award**<br>Top 9 of 69 teams |
 | <strong><code>2025</code></strong> | **7th UMC Hackathon** ([In2the](https://github.com/7th-UMC-Hackathon-E/client))<br>University MakeUs Challenge (UMC), NE(O)RDINARY | **Excellence Award**<br>3rd Place |
-| <strong><code>2024</code></strong> | **UGGthon 2024** ([LOOKEY](https://github.com/minzee09/UGGthon_Team1_FE))<br>Seoul Women's University chapters of UMC, 9oormthonUNIV and GDGoC | **2nd Place** |
+| <strong><code>2024</code></strong> | **UGGthon 2024** ([LOOKEY](https://github.com/minzee09/UGGthon_Team1_FE))<br>Seoul Women's University chapters of UMC, 9oormthonUNIV and GDGoC | **Top Excellence Award**<br>2nd Place |
 | <strong><code>2024</code></strong> | **AI SPARKS 2024 Startup Idea Competition** ([CheriC](https://github.com/CheriC-2024/Frontend_Android))<br>Hongik Venture Institute (HIVe), Insunet FC | **Encouragement Award**<br>Top 12 of 96 teams |
 
 ## Education & Training
 
 <table>
   <tr>
-    <td valign="top" align="center" width="180"><strong><code>2026.07–2026.12</code></strong></td>
+    <td valign="top" align="center" width="180"><strong><code>2026.07–2026.12</code></strong><br>Bootcamp</td>
     <td width="690"><strong>SKALA (SK AI Leader Academy)</strong><br>
     Completed the fourth cohort of SK AX’s AI Service Development Program.</td>
   </tr>
   <tr>
-    <td valign="top" align="center" width="180"><strong><code>2020.03–2025.08</code></strong></td>
-    <td width="690"><strong>Seoul Women's University &nbsp; B.Eng.</strong><br>
+    <td valign="top" align="center" width="180"><strong><code>2020.03–2025.08</code></strong><br>B.Eng.</td>
+    <td width="690"><strong>Seoul Women's University</strong><br>
     Digital Media Design and Applications<br>
     Software Convergence (Double Major)</td>
   </tr>
   <tr>
-    <td valign="top" align="center" width="180"><strong><code>2023.08–2023.12</code></strong></td>
+    <td valign="top" align="center" width="180"><strong><code>2023.08–2023.12</code></strong><br>Exchange Student</td>
     <td width="690"><strong>North Dakota State University</strong><br>
-    Computer Science exchange student in Fargo, ND (GPA 4.0/4.0).<br>
-    Worked part-time at <strong>Caribou Coffee</strong>, served customers in English and earned top marks from my manager.</td>
+    Studied Computer Science in Fargo, ND (GPA 4.0/4.0).<br>
+    Served customers in English at <strong>Caribou Coffee</strong> and earned top marks from my manager.</td>
   </tr>
 </table>
 
